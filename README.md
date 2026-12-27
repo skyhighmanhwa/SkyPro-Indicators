@@ -37,9 +37,9 @@ Uses the Stochastic to identify a setup, draws Fibonacci retracement zones and m
 <img width="1396" height="647" alt="SlingShotPullback-V3" src="https://github.com/user-attachments/assets/7208da7a-da58-49bc-b8c6-bf319eaef859" />
 
 ## Renko Reversal
-Displays reversal signals and includes a detachable settings panel and configuration studio.
-<img width="406" height="592" alt="RenkoReversal-configuration" src="https://github.com/user-attachments/assets/d72e57bb-58ef-4986-aab8-7451c35e0873" />
-<img width="404" height="610" alt="RenkoReversal-settings" src="https://github.com/user-attachments/assets/afef093e-c3ab-4d28-a180-9ccaed92b85d" />
+Displays reversal signals and includes a detachable settings panel and configuration studio. Its automatic trade management supports long, short, and full-auto operation.
+<img width="2302" height="976" alt="Renko Reversal Chart" src="https://github.com/user-attachments/assets/4d9932a7-eaf5-41d5-94e5-4485bc333698" />
+
 
 
 ## TrendMoMo Pro
